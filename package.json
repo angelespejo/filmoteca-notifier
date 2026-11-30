@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@release-it/bumper": "~8.0.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/node-cron": "3.0.11",
     "@types/nodemailer": "8.0.2",
     "auto-changelog": "~2.7.0",
